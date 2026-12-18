@@ -1,0 +1,66 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# A house's records, including text registers and revision manifests, are private.
+/houses/
+/source/
+/models/
+/views/
+/handover/
+/backups/
+/private-backups/
+/House Renovation Backups/
+/.codex/
+
+# Local environments, credentials, credentials stores and scratch output.
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.egg-info/
+/_site/
+/demo-output/
+.ruff_cache/
+.pytest_cache/
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
+*.blend
+*.blend[0-9]
+*.FCBak
+*.FCStd
+!examples/structural-opening/reference/Scratch opening.FCStd
+!examples/whole-house-changes/reference/Example rear rooms.FCStd
+
+# Reviewed, reproducible reader issues from the fictional Alder Cottage examples.
+!examples/audience-packs/reference/Alder-Cottage-audience-editions.zip
+!examples/component-pack/reference/Alder-Cottage-handover.zip
+!examples/trade-schedules/reference/Alder-Cottage-trade-handover.zip
+!examples/furnished-room/reference/Alder-Cottage-furnished-handover.zip
+
+# Reviewed original Orchard Fold models and published Alder example downloads.
+!examples/conservatory/reference/Orchard-Fold.FCStd
+!examples/conservatory/reference/Orchard-Fold.blend
+!/downloads/Alder-Cottage-architect-pack.zip
+!/downloads/Alder-Cottage-buyer-brief.zip
+!/downloads/Alder-Cottage-cost-schedule.zip
+!/downloads/Alder-Cottage-decorator-finishes.zip
+!/downloads/Alder-Cottage-drawing.zip
+!/downloads/Alder-Cottage-homeowner-presentation.zip
+!/downloads/Alder-Cottage-programme.zip
+!/downloads/Alder-Cottage-room-review.zip
+!/downloads/Alder-Cottage-shopping.zip
+!/downloads/Alder-Cottage-furnished-handover.zip
+/docs/graphviz/node_modules/
+
+# Rebuilt outputs of the Ryecroft film example.
+/examples/ryecroft-film/film/node_modules/
+/examples/ryecroft-film/film/frames/
+/examples/ryecroft-film/film/stills/
+/examples/ryecroft-film/film/renders/
+/examples/ryecroft-film/film/music/
+/examples/ryecroft-film/film/channel.js
+/examples/ryecroft-film/film/timing.json
+/examples/ryecroft-film/film/assets/*.wav
+/examples/ryecroft-film/film/assets/sfx-events.json

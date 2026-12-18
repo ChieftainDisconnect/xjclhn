@@ -1,0 +1,6 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Blender House Walkthrough"
+  short_description: "Walk through a house and see it from a chosen seat"
+policy:
+  allow_implicit_invocation: false
