@@ -1,6 +1,6 @@
 # 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
 PyMuPDF==2.1
 Pillow
-XlsxWriter==3.3.4
+XlsxWriter==3.3.7
 openpyxl>=3.1.5,<4
 python-pptx==1.0.2
